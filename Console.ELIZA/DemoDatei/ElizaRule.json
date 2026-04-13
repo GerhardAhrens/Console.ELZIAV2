@@ -1,0 +1,79 @@
+﻿{
+  "rules": [
+    {
+      "id": "emotion_sad",
+      "description": "Traurigkeit erkennen",
+      "enabled": true,
+      "triggers": [ "traurig", "unglücklich", "deprimiert" ],
+      "matchMode": "any",
+      "topic": "Emotion",
+      "priority": 100,
+      "contextWeight": 3,
+      "emotionLevel": 2,
+      "responses": [
+        {
+          "text": "Warum fühlst du dich {0}?",
+          "type": "question",
+          "weight": 2
+        },
+        {
+          "text": "Das klingt sehr belastend.",
+          "type": "support",
+          "weight": 1
+        }
+      ],
+      "followUps": [
+        "Was hat das ausgelöst?",
+        "Was würde dir jetzt helfen?"
+      ]
+    },
+    {
+      "id": "family_parents",
+      "description": "Familienthema",
+      "enabled": true,
+      "triggers": [ "mutter", "vater", "eltern" ],
+      "topic": "Family",
+      "priority": 70,
+      "contextWeight": 2,
+      "responses": [
+        {
+          "text": "Erzähl mir mehr über deine Familie.",
+          "type": "question"
+        }
+      ]
+    },
+    {
+      "id": "hobby_parents",
+      "description": "Thema zum Hobby",
+      "enabled": true,
+      "triggers": [ "programm", "programmieren", "fehler" ],
+      "topic": "Hobby",
+      "priority": 60,
+      "contextWeight": 2,
+      "responses": [
+        {
+          "text": "Erzähl mir mehr über deine Hobby.",
+          "type": "question"
+        },
+        {
+          "text": "Hast Du noch weitere Hobbies.",
+          "type": "question"
+        }
+      ]
+    },
+    {
+      "id": "greeting",
+      "enabled": true,
+      "triggers": [ "hallo", "hi" ],
+      "topic": "None",
+      "priority": 10,
+      "contextWeight": 0,
+      "responses": [
+        {
+          "text": "Hallo. Wie geht es dir?",
+          "type": "neutral"
+        }
+      ]
+    }
+  ]
+}

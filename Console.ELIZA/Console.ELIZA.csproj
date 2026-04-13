@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows10.0.17763.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <ApplicationIcon>Resources\Console.Template.ico</ApplicationIcon>
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <EnforceCodeStyleInBuild>True</EnforceCodeStyleInBuild>
+    <RunAnalyzersDuringLiveAnalysis>False</RunAnalyzersDuringLiveAnalysis>
+    <EnableNETAnalyzers>True</EnableNETAnalyzers>
+    <AssemblyVersion>2.0.2026.5</AssemblyVersion>
+    <FileVersion>2.0.2026.5</FileVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="DemoDatei\ElizaRule.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="DemoDatei\ElizaRule.json" />
+    <Content Include="Resources\Console.Template.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Core\" />
+  </ItemGroup>
+
+  <Target Name="PostBuild" AfterTargets="PostBuildEvent">
+    <Exec Command="echo %25date%25 %25time%25 &gt; &quot;$(ProjectDir)\Resources\BuildDate.txt&quot;" />
+  </Target>
+
+</Project>
