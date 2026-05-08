@@ -8,7 +8,7 @@
 Das Programm setzte die Funktionen des klassischen [ELIZA-Chatbots](https://de.wikipedia.org/wiki/ELIZA) in C# unter NET 10 um. Der in den 1960er Jahren von Joseph Weizenbaum entwickelt wurde. ELIZA simuliert ein Gesprächspartner, indem es auf Benutzereingaben mit vorgefertigten Antworten reagiert, die oft psychotherapeutische Gespräche nachahmen.
 
 ## Historie
-Diese ELIZA-Implementierung ist meine dritte Portierung von ELIZA. Die vorherigen Portierungen waren von [LIBS](https://de.wikipedia.org/wiki/Lisp) (mitte der 1980er) => [Fortran](https://de.wikipedia.org/wiki/Fortran) (Ende der 1990er) => [Basic](https://de.wikipedia.org/wiki/BASIC) und nun nach C# (01/2026).
+Diese ELIZA-Implementierung ist meine dritte Portierung von ELIZA. Die vorherigen Portierungen waren von [LIPS](https://de.wikipedia.org/wiki/Lisp) (mitte der 1980er) => [Fortran](https://de.wikipedia.org/wiki/Fortran) (Ende der 1990er) => [Basic](https://de.wikipedia.org/wiki/BASIC) und nun nach C# (01/2026).
 
 ## Hinweis Beispielprojekt
 Dieses Beispielprojekt dient nur zu Demonstrationszwecken und zeigt die grundlegenden Funktionen eines ELIZA-Chatbots. Es ist nicht als voll funktionsfähiger Chatbot gedacht, sondern eher als eine einfache Implementierung, die die Prinzipien von ELIZA veranschaulicht. Generell kann das Projekt auch als Denkansatz geeignet sein, um einen eigenen Chatbot zu entwickeln.
